@@ -3,10 +3,10 @@ Here are a few tips and tricks for strategies and your bot.
 ## Changing the team.
 It's easy to code your bot so it only plays correctly on red, but what if you want to make your bot play as blue? It's actually easier than you think.
 
-All you need to do is every time you reference the board or a hex tile, swap the rows and column, or the x and y. For instance, change every
+All you need to do is every time you reference the board or a hex tile, swap the rows and column, the x and y, and the red and blues. For instance, change every
 - `grid.is_empty(x,y)` to `grid.is_empty(y,x)` 
-- `grid.is_red(x,y)` to `grid.is_red(y,x)`
-- `grid.is_blue(x,y)` to `grid.is_blue(y,x)`
+- `grid.is_red(x,y)` to `grid.is_blue(y,x)`
+- `grid.is_blue(x,y)` to `grid.is_red(y,x)`
 - `grid.get(x,y)` to `grid.get(y,x)`
 - `grid.row(x)` to `grid.column(x)`
 
