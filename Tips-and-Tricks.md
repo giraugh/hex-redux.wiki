@@ -19,4 +19,4 @@ Bridging is an advanced hex strategy if you can code it.
 
 If red takes the tile at B or D, blue can take the other and keep the connection. A and C are therefore "safely connected" even though there are no tiles between them.
 
-There is an implementation of bridging in [Light.hex](https://github.com/retroverse/Hex/blob/gh-pages/BOTS/Light.hex). This bot was made an older version of Hex, and therefore cannot be copied and pasted into hex-redux. You can try this bot at the old [Hex](ewanb.me/Hex) site.
+There is an implementation of bridging in [Light.hex](https://github.com/retroverse/Hex/blob/gh-pages/BOTS/Light.hex) and [Storm.hex](https://github.com/retroverse/Hex/blob/gh-pages/BOTS/Storm.hex). This bot was made for an older version of Hex, and therefore cannot be copied and pasted into hex-redux. You can try this bot at the old [Hex](ewanb.me/Hex) site.
