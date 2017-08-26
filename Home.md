@@ -56,6 +56,8 @@ return _.sample(empty)
 
 This is where you would put the logic that you want to run that controls your bot. The code here is fairly self explanatory. [lodash](https://lodash.com/) is a utility library designed for functional programming. It's not essential but can make your code neater. `_.sample` gets a [random element](https://lodash.com/docs/4.17.4#sample) from an array.
 
+There are other bots on the [samples](https://github.com/retroverse/hex-redux/wiki/Samples) page that you can take a look at
+
 ## Grid object
 The grid object is your representation of the board. It has several methods you can use.
 
