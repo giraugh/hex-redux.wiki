@@ -1,5 +1,3 @@
-# Welcome to Hex
-
 Hex is a game where players take it in turns to take tiles from a grid of hexagons. The aim of the game is to connect two opposite sides of the grid.
 
 - Player 1, or Red, has to connect the left and right sides
@@ -67,7 +65,7 @@ The grid object is your representation of the board. It has several methods you 
 - `grid.is_blue(x, y)`
 - `grid.is_red(x, y)`
 - `grid.is_opposite(h, o)` Returns if the hex objects h and o are of opposite colours
-- `grid.neighbours(h)` Returns the neighbors of a hex object
+- `grid.neighbours(h)` Returns the neighbours of a hex object
 - `grid.is_neighbour(x1, y1, x2, y2)` Returns whether two hex's are neighbours
 - `grid.row(y)` Returns the row of hexes with given y value
 - `grid.column(x)` Returns the column of hexes with the given x value
@@ -79,3 +77,27 @@ If you want to take the tile at (4,2). Put this in your main function.
 return grid.hex(4,2)
 ```
 
+## Class variables and construtors
+The bot class persists between turns. This means you can add class variables for any important information you want to store for reference on another turn.
+
+Prepending `this` to the variable will make it a class variable.
+```javascript
+this.variable = val
+```
+Instead of `this`, you can prepend `$` instead. This is equivalent and is a shorthand.
+```javascript
+$variable = val
+```
+
+To run code before your bot starts, for instance, initializing any class variables, you can add a constructor.
+```javascript
+return class RedBot extends Bot {
+    constructor(){
+        super();
+        // Run setup code here
+    }
+    main(grid) {
+        // Bot Logic
+    }
+}
+```
