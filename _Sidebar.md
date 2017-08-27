@@ -1,0 +1,6 @@
+- __Hex-Redux__
+  - [Welcome To Hex](https://github.com/retroverse/hex-redux/wiki/Welcome-to-Hex)
+  - [Tips & Tricks](https://github.com/retroverse/hex-redux/wiki/Tips-and-Tricks)
+  - [Samples](https://github.com/retroverse/hex-redux/wiki/Samples)
+- __Grid Functions__
+  - [grid.get()](https://github.com/retroverse/hex-redux/wiki/grid.get())
