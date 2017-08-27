@@ -1,4 +1,4 @@
-Here are a few tips and tricks for strategies and your bot.
+Here are a few tips, tricks and strategies for your bot.
 
 ## Changing the team.
 It's easy to code your bot so it only plays correctly on red, but what if you want to make your bot play as blue? It's actually easier than you think.
