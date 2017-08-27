@@ -3,7 +3,7 @@ __Returns whether two given hex's have opposite colours.__
 ### Arguments
 ##### grid.is_blue(h, o)
 - ___h___: The hex to test
-- ___h___: The other hex to test
+- ___o___: The other hex to test
 
 ### Example
 ```javascript
