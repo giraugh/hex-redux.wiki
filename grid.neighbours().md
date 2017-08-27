@@ -1,4 +1,4 @@
-__Returns all neighbours of a given hex.__
+__Returns an array of all neighbours of a given hex.__
 
 ### Arguments
 ##### grid.neighbours(x, y)
