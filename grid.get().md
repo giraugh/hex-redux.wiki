@@ -1,4 +1,3 @@
-# grid.get()
 __Gets a hex from the grid.__
 
 ### Arguments
