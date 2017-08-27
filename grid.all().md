@@ -1,4 +1,4 @@
-__Returns an array of all hex's on the board. __
+__Returns an array of all hex's on the board.__
 
 ### Example
 ```javascript
