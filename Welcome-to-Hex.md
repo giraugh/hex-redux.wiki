@@ -16,8 +16,10 @@ return class RedBot extends Bot {
     main(grid) {
         // Get all hexs
         let all = grid.all()
+
         // Filter for those that are empty
         let empty = all.filter(grid.is_empty)
+
         // Use lodash to get a random one
         return _.sample(empty)
     }
