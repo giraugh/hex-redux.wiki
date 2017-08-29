@@ -30,3 +30,42 @@ return class Line extends Bot {
     }
 }
 ```
+
+## StatBot
+
+```javascript
+return class StatBot extends Bot {
+    /* 
+        ------------------------------------
+        StatBot by retroverse
+        ------------------------------------
+    
+        A navigating bot with only one statement of code.
+        Inspired by functional and the bot featured in
+        this github issue: 
+        https://github.com/retroverse/hex-redux/issues/21
+    
+    */
+    main(grid) {
+        return grid.all()
+            .filter(h => h.value === this.colour)
+            .length === 0 
+                ? _.sample(
+                    this.colour == 'red' 
+                        ? grid.column(0)
+                        : grid.row(0)
+                    )
+                : grid.all()
+                    .filter(h => h.value === this.colour)
+                    .map(grid.neighbours.bind(grid))
+                    .reduce((a, b) => a.concat(b))
+                    .filter(grid.is_empty)
+                    .reduce(
+                        this.colour === 'red'
+                            ? (a, b) => a.x > b.x ? a : b
+                            : (a, b) => a.y > b.y ? a : b
+                    )
+            
+    }
+}
+``
