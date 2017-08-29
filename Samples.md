@@ -57,7 +57,7 @@ return class StatBot extends Bot {
     } else {
       // Get all of our tile's neighbours
       let neighbours = ourTiles.map(
-        grid.neighbours.bind(grid)
+        grid.neighbours
       ).reduce(
         (a, b) => a.concat(b)
       )
@@ -115,7 +115,7 @@ return class StatBot extends Bot {
                     )
                 : grid.all()
                     .filter(h => h.value === this.colour)
-                    .map(grid.neighbours.bind(grid))
+                    .map(grid.neighbours)
                     .reduce((a, b) => a.concat(b))
                     .filter(grid.is_empty)
                     .reduce(
