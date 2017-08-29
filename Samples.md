@@ -14,7 +14,7 @@ return class RedBot extends Bot {
 ```
 
 ## Line
-Draws a line of tiles from left to right. Simple, but not safe. Only picks tiles in the top row.
+Draws a line of tiles from left to right. Simple, but not guaranteed to complete a given turn. Only picks tiles in the top row.
 
 ```javascript
 return class Line extends Bot {
