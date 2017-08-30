@@ -96,7 +96,7 @@ $variable = val
 To run code before your bot starts, for instance, initializing any class variables, you can add an init method.
 ```javascript
 return class RedBot extends Bot {
-    init(){
+    init (){
         // Run setup code here
     }
     main(grid) {
