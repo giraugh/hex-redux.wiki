@@ -81,7 +81,7 @@ If you want to take the tile at (4,2). Put this in your main function.
 return grid.get(4,2)
 ```
 
-## Class variables and construtors
+## Class variables and constructors
 The bot class persists between turns. This means you can add class variables for any important information you want to store for reference on another turn.
 
 Prepending `this` to the variable will make it a class variable.
@@ -93,11 +93,10 @@ Instead of `this`, you can prepend `$` instead. This is equivalent and is a shor
 $variable = val
 ```
 
-To run code before your bot starts, for instance, initializing any class variables, you can add a constructor.
+To run code before your bot starts, for instance, initializing any class variables, you can add an init method.
 ```javascript
 return class RedBot extends Bot {
-    constructor(){
-        super();
+    init(){
         // Run setup code here
     }
     main(grid) {
