@@ -1,9 +1,12 @@
-__Returns whether two given hex's have opposite colours.__
+__Returns whether two given hex's have opposite colours. Returns false if either value is `neutral`.__
 
 ### Arguments
 ##### grid.is_blue(h, o)
 - ___h___: The hex to test
 - ___o___: The other hex to test
+##### grid.is_blue(v1, v2)
+- ___v1___: The value to compare
+- ___v2___: The other value to compare
 
 ### Example
 ```javascript
