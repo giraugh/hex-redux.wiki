@@ -2,6 +2,7 @@
   - [Welcome To Hex](https://github.com/retroverse/hex-redux/wiki/Welcome-to-Hex)
   - [Tips & Tricks](https://github.com/retroverse/hex-redux/wiki/Tips-and-Tricks)
   - [Samples](https://github.com/retroverse/hex-redux/wiki/Samples)
+  - [Compiling Hex](https://github.com/retroverse/hex-redux/wiki/Compiling-Hex-Redux)
 - __Grid Functions__
   - [grid.get()](https://github.com/retroverse/hex-redux/wiki/grid.get())
   - [grid.all()](https://github.com/retroverse/hex-redux/wiki/grid.all())
