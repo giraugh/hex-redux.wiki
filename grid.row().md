@@ -1,7 +1,7 @@
 __Returns an array of all hex's in a given row.__
 
 ### Arguments
-##### grid.row(n)
+##### grid.row(n) -> [Hex, Hex, ...]
 - ___n___: The number of the row to get. Starts at zero.
 
 ### Example
