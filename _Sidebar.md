@@ -14,3 +14,7 @@
   - [grid.is_opposite()](https://github.com/retroverse/hex-redux/wiki/grid.is_opposite())
   - [grid.is_neighbour()](https://github.com/retroverse/hex-redux/wiki/grid.is_neighbour())
   - [grid.clone()](https://github.com/retroverse/hex-redux/wiki/grid.clone())
+  - [grid.take()](https://github.com/retroverse/hex-redux/wiki/grid.take())
+  - [grid.set()](https://github.com/retroverse/hex-redux/wiki/grid.set())
+
+
