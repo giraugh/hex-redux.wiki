@@ -1,5 +1,8 @@
 __Gets a hex from the grid.__
 
+### Return Type
+Hex
+
 ### Arguments
 ##### grid.get(x, y)
 - ___x___: The x position of the hex to get.
