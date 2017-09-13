@@ -6,8 +6,8 @@ __A utility class for making bridges.__
 - ___end___: The second hex of the bridge.
 
 ### Public Properties
-- ___start___: The x position of the hex.
-- ___end___: The y position of the hex.
+- ___start___: The first hex of the bridge.
+- ___end___: The second hex of the bridge.
 
 ### Public Methods
 ##### positions(grid) -> [Hex, Hex]
