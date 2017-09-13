@@ -16,5 +16,7 @@
   - [grid.clone()](https://github.com/retroverse/hex-redux/wiki/grid.clone())
   - [grid.take()](https://github.com/retroverse/hex-redux/wiki/grid.take())
   - [grid.set()](https://github.com/retroverse/hex-redux/wiki/grid.set())
+  - [grid.is()](https://github.com/retroverse/hex-redux/wiki/grid.is())
+  - [grid.isnt()](https://github.com/retroverse/hex-redux/wiki/grid.isnt())
 
 
