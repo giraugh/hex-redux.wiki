@@ -1,7 +1,7 @@
 __Returns a function which can be used to filter for hexs with a specific value.__
 
 ### Arguments
-##### grid.is(value) -> Hex -> Boolean
+`grid.is(value) => Hex => Boolean`
 - ___value___: The value to filter for
 
 ### Example
