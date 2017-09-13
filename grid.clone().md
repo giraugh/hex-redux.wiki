@@ -1,7 +1,7 @@
 __Returns a copy of `grid`.__
 
 ### Arguments
-##### grid.clone() -> Grid
+`grid.clone() => Grid`
 
 ### Example
 ```javascript
