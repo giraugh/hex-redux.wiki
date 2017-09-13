@@ -22,4 +22,5 @@
 - __Classes__
   - [Hex](https://github.com/retroverse/hex-redux/wiki/Hex)
   - [Bridge](https://github.com/retroverse/hex-redux/wiki/Bridge)
+  - [Bot](https://github.com/retroverse/hex-redux/wiki/Bot)
 
