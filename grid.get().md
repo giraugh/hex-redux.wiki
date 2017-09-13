@@ -6,7 +6,7 @@ __Returns a hex from the grid.__
 - ___y___: The y position of the hex to get.
 - ___isSilent___: Whether out-of-bounds errors should be silenced.
 
-##### grid.get(h) -> Hex
+`grid.get(h) -> Hex`
 - ___h___: The hex to get. (just returns this argument)
 
 ### Example
