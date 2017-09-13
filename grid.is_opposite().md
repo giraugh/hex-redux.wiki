@@ -1,10 +1,11 @@
 __Returns whether two given hex's have opposite colours. Returns false if either value is `neutral`.__
 
 ### Arguments
-##### grid.is_blue(h, o) -> Boolean
+`grid.is_opposite(h, o) => Boolean`
 - ___h___: The hex to test
 - ___o___: The other hex to test
-##### grid.is_blue(v1, v2) -> Boolean
+
+`grid.is_opposite(v1, v2) => Boolean`
 - ___v1___: The value to compare
 - ___v2___: The other value to compare
 
