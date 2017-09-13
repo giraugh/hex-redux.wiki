@@ -1,4 +1,4 @@
-__The class for all hexs in hex!.__
+__The class for all hexs in hex!__
 
 ### Constructor
 ##### new Hex(x, y, {value}) -> Hex
