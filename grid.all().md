@@ -1,7 +1,7 @@
 __Returns an array of all hex's on the board.__
 
 ### Arguments
-##### grid.all() -> [Hex, ...]
+`grid.all() => [Hex, ...]`
 - ___h___: The hex to get. (just returns this argument)
 
 
