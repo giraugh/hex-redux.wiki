@@ -4,6 +4,7 @@ __Returns whether a given hex is blue.__
 `grid.is_blue(x, y) => Boolean`
 - ___x___: The x position of the hex to test
 - ___y___: The y position of the hex to test.
+
 `grid.is_blue(h) => Boolean`
 - ___h___: The hex to test
 
