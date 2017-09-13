@@ -18,5 +18,7 @@
   - [grid.set()](https://github.com/retroverse/hex-redux/wiki/grid.set())
   - [grid.is()](https://github.com/retroverse/hex-redux/wiki/grid.is())
   - [grid.isnt()](https://github.com/retroverse/hex-redux/wiki/grid.isnt())
-
+- __Classes__
+  - [Hex](https://github.com/retroverse/hex-redux/wiki/Hex)
+  - [Bridge](https://github.com/retroverse/hex-redux/wiki/Bridge)
 
