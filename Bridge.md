@@ -1,7 +1,7 @@
 __A utility class for making bridges.__
 
 ### Constructor
-`new Hex(start, end) => Hex`
+`new Bridge(start, end) => Bridge`
 - ___start___: The first hex of the bridge.
 - ___end___: The second hex of the bridge.
 
